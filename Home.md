@@ -1,1 +1,1 @@
-Welcome to the pepecoin wiki!
+![](https://archive-media-0.nyafuu.org/bant/image/1494/73/1494730100805.jpg)
